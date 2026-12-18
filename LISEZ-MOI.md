@@ -1,7 +1,7 @@
 # Blog Bouge. — mode d'emploi
 
 Le blog est rangé sur **GitHub** (l'armoire), affiché par **Cloudflare Pages** (la vitrine, gratuite),
-et tu le gères depuis **ton-site/admin** (ton bureau).
+(offre Workers gratuite), et tu le gères depuis **ton-site/admin** (ton bureau).
 
 ## Mettre le blog en ligne (une seule fois)
 
@@ -10,13 +10,15 @@ et tu le gères depuis **ton-site/admin** (ton bureau).
    dossier (pas le dossier lui-même). Valide avec « Commit changes ».
    Astuce : sur Mac, le fichier caché `.node-version` n'apparaît pas toujours. Ce n'est pas grave.
 2. **Cloudflare** : crée un compte gratuit sur cloudflare.com, puis va dans **Workers & Pages** →
-   **Créer** → onglet **Pages** → **Connect to Git**. Autorise GitHub et choisis `bouge-blog`.
-3. **Réglages** : dans « Framework preset », choisis **Eleventy** (ou laisse vide), puis remplis :
+   **Create application** → **Import a repository** (GitHub) → choisis `bouge-blog`.
+3. **Réglages** :
+   - Project name : `bouge-blog`
    - Build command : `npm run build`
-   - Build output directory : `_site`
-   Clique sur **Save and Deploy**. 1 à 2 minutes plus tard, le blog est en ligne sur `bouge-blog.pages.dev`.
-4. Si Cloudflare te donne une autre adresse (par exemple `bouge-blog-abc.pages.dev`), dis-le à Claude
-   ou remplace l'adresse dans `src/_data/site.json`, `src/admin/config.yml` et `src/robots.txt`.
+   - Deploy command : `npx wrangler deploy` (laisse ce qui est proposé)
+   Clique sur **Deploy**. 1 à 2 minutes plus tard, le blog est en ligne sur
+   `bouge-blog.emivadrouille37.workers.dev`. Le fichier `wrangler.jsonc` contient déjà les réglages.
+4. Si Cloudflare te donne une autre adresse, dis-le à Claude ou remplace-la dans
+   `src/_data/site.json`, `src/admin/config.yml` et `src/robots.txt`.
 
 ## Ton nom de domaine (optionnel)
 

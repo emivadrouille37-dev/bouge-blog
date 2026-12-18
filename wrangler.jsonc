@@ -1,0 +1,9 @@
+// Réglages Cloudflare : le site construit (dossier _site) est servi tel quel.
+{
+  "name": "bouge-blog",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page"
+  }
+}

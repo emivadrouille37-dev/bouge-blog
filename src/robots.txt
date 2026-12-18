@@ -1,3 +1,3 @@
 User-agent: *
 Disallow: /admin/
-Sitemap: https://bouge-blog.pages.dev/sitemap.xml
+Sitemap: https://bouge-blog.emivadrouille37.workers.dev/sitemap.xml

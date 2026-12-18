@@ -8,8 +8,8 @@ backend:
 media_folder: src/img/uploads
 public_folder: /img/uploads
 
-site_url: https://bouge-blog.pages.dev
-display_url: https://bouge-blog.pages.dev
+site_url: https://bouge-blog.emivadrouille37.workers.dev
+display_url: https://bouge-blog.emivadrouille37.workers.dev
 
 collections:
   - name: articles
