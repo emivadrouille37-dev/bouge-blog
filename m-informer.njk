@@ -1,0 +1,48 @@
+---
+layout: base.njk
+title: "M'informer sur la sédentarité"
+description: "Tous les articles de Bouge. sur la sédentarité : actu et études décryptées, conseils pour être moins sédentaire au travail et en télétravail, petits défis du quotidien."
+permalink: /m-informer/
+eleventyExcludeFromCollections: true
+---
+<section class="conteneur bloc bloc--haut">
+  <h1 class="titre-page">M'informer sur la sédentarité</h1>
+  <p class="intro-page">Études, chiffres, conseils concrets : tout ce qu'il faut savoir sur la sédentarité, expliqué simplement et toujours avec les sources. Pour comprendre pourquoi on est (presque) tous sédentaires, et comment bouger un peu plus souvent.</p>
+
+  <div class="outils" role="group" aria-label="Filtrer les articles">
+    <div class="filtres" id="filtres">
+      {% for c in ["Tout", "Actu", "Astuces", "Défis", "Coulisses"] %}
+      <button type="button" class="filtre" data-c="{{ c }}" aria-pressed="{{ 'true' if c == 'Tout' else 'false' }}">{{ c }}</button>
+      {% endfor %}
+    </div>
+    <input class="recherche" id="recherche" type="search" placeholder="Rechercher un article…" aria-label="Rechercher un article">
+  </div>
+
+  {% set liste = collections.articles %}
+  {% include "liste.njk" %}
+  <p class="vide" id="aucun" hidden>Aucun article ne correspond. Essaie un autre mot 🌱</p>
+</section>
+
+<script>
+{
+  let cat = "Tout";
+  const cartes = [...document.querySelectorAll(".carte")];
+  const q = document.getElementById("recherche");
+  const filtrer = () => {
+    const t = q.value.trim().toLowerCase();
+    let n = 0;
+    cartes.forEach((c) => {
+      const ok = (cat === "Tout" || c.dataset.cat === cat) && c.textContent.toLowerCase().includes(t);
+      c.hidden = !ok; if (ok) n++;
+    });
+    document.getElementById("aucun").hidden = n > 0;
+  };
+  document.getElementById("filtres").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-c]"); if (!b) return;
+    cat = b.dataset.c;
+    document.querySelectorAll(".filtre").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    filtrer();
+  });
+  q.addEventListener("input", filtrer);
+}
+</script>

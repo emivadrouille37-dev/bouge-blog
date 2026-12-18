@@ -1,0 +1,52 @@
+---
+layout: base.njk
+title: Contact
+titre_seo: "Contacter Emimoove, le média sur la sédentarité | Bouge."
+description: "Contacter Emimoove, le média qui sensibilise à la sédentarité : question, collaboration, partenariat ou intervention en entreprise sur la sédentarité au travail."
+permalink: /contact/
+eleventyExcludeFromCollections: true
+---
+<section class="conteneur bloc bloc--haut">
+  <h1 class="titre-page">Contact</h1>
+  <p class="intro-page">Une question sur la sédentarité, une idée d'article, une collaboration avec un média engagé, ou une intervention pour sensibiliser tes équipes à la sédentarité au travail ? Écris-moi.</p>
+
+  <div class="contact">
+    <div class="coords">
+      <h2>Emi — Emimoove</h2>
+      <p>Créatrice du média Bouge., qui sensibilise à la sédentarité</p>
+      <dl>
+        <div><dt>E-mail</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+        <div><dt>Basée en</dt><dd>{{ site.region }}</dd></div>
+        <div><dt>Instagram</dt><dd><a href="{{ site.reseaux.instagram }}">Instagram</a></dd></div>
+        <div><dt>YouTube</dt><dd><a href="{{ site.reseaux.youtube }}">@Emimoove</a></dd></div>
+        <div><dt>TikTok</dt><dd><a href="{{ site.reseaux.tiktok }}">@emimoove</a></dd></div>
+      </dl>
+    </div>
+
+    {% if site.web3forms_cle %}
+    <!-- Formulaire envoyé par Web3Forms (gratuit) : les messages arrivent directement dans ta boîte mail -->
+    <form class="formulaire" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="{{ site.web3forms_cle }}">
+      <input type="hidden" name="subject" value="Nouveau message depuis le blog Bouge.">
+      <input type="hidden" name="from_name" value="Blog Bouge.">
+      <input type="hidden" name="redirect" value="{{ site.url }}/merci/">
+      <input type="checkbox" name="botcheck" class="cache" tabindex="-1" autocomplete="off">
+      <h2>Envoyer un message</h2>
+      <label>Ton prénom<input name="prenom" autocomplete="given-name" required></label>
+      <label>Ton e-mail<input name="email" type="email" autocomplete="email" required></label>
+      <label>Sujet
+        <select name="sujet">
+          <option>Une question</option><option>Une idée d'article</option><option>Une collaboration</option><option>Une intervention en entreprise sur la sédentarité</option><option>Autre chose</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <div><button class="bouton" type="submit">Envoyer</button></div>
+    </form>
+    {% else %}
+    <div class="formulaire">
+      <h2>Écris-moi</h2>
+      <p>Le plus simple : un petit mail à <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Je te réponds dès que possible 💚</p>
+    </div>
+    {% endif %}
+  </div>
+</section>

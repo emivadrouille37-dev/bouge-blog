@@ -1,0 +1,82 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <div class="conteneur hero__in">
+    <div>
+      <p class="surtitre">Le média qui sensibilise à la sédentarité</p>
+      <h1 class="hero__titre">Bouge aujourd'hui pour demain<span class="logo__point">.</span></h1>
+      <p class="hero__texte">Bouge. centralise et vulgarise l'information liée à la sédentarité, dans le but de partager des gestes simples pour être moins sédentaire au quotidien. On n'invente rien, on sensibilise.</p>
+      <a href="/m-informer/" class="bouton">M'informer</a>
+    </div>
+    <div class="journee" aria-label="Exemple de journée suivie avec l'appli Bouge.">
+      <div class="journee__tete"><h2>Ta journée</h2><span class="pastille pastille--actu">Aperçu de l'appli</span></div>
+      <div class="journee__anneau">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="50" fill="none" stroke="#E6E9DA" stroke-width="12"/>
+          <circle cx="60" cy="60" r="50" fill="none" stroke="#FEE231" stroke-width="12" stroke-linecap="round" stroke-dasharray="235.6 314.2" transform="rotate(-90 60 60)"/>
+          <text x="60" y="58" text-anchor="middle" font-family="Fraunces,serif" font-weight="900" font-size="30" fill="#1B3B36">45</text>
+          <text x="60" y="78" text-anchor="middle" font-size="13" fill="#1B3B36">min assis·e</text>
+        </svg>
+        <p><strong>45 min assis·e.</strong>Un petit tour jusqu'à la fontaine ?</p>
+      </div>
+      <div class="frise">
+        {%- set frise = "aaaddaaamaaaadaaammdaaaaaaddmaaadaaaaamdaaam" -%}
+        {%- for c in frise | list -%}<i class="{{ 'd' if c == 'd' else ('m' if c == 'm' else '') }}"></i>{%- endfor -%}
+      </div>
+      <div class="frise__heures"><span>8 h</span><span>11 h</span><span>14 h</span><span>17 h</span><span>19 h</span></div>
+      <div class="legende"><span style="--c:#D9D2E9">Assis·e</span><span style="--c:#C2CD4B">Debout</span><span style="--c:#28947F">Marche</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="conteneur definition" aria-labelledby="def-titre">
+  <h2 id="def-titre">La sédentarité, c'est quoi exactement ?</h2>
+  <div>
+    <p>La <strong>sédentarité</strong>, c'est le temps passé éveillé assis ou allongé, en bougeant très peu : devant un ordinateur, un écran, au volant ou dans les transports. Ce n'est pas la même chose que l'<strong>inactivité physique</strong>, qui veut dire ne pas bouger assez dans la semaine.</p>
+    <p>On peut donc être sportif·ve <strong>et</strong> sédentaire. C'est même très courant : on court le week-end, puis on reste 8 heures par jour sur une chaise.</p>
+    <div class="chiffre">
+      <strong>95 %</strong>
+      <p>des adultes en France sont exposés à un risque pour leur santé, faute d'activité physique suffisante ou à cause d'un temps trop long passé assis.</p>
+      <small>Source : <a href="https://www.anses.fr/fr/content/manque-dactivite-physique-et-exces-de-sedentarite-une-priorite-de-sante-publique">Anses, février 2022</a></small>
+    </div>
+  </div>
+</section>
+
+<section class="moi">
+  <div class="conteneur moi__in">
+    <div class="moi__qui">
+      <img class="moi__photo" src="/img/emi.webp" width="220" height="220" alt="Portrait d'Emi, créatrice du média Bouge.">
+      <h2>Moi c'est Emi, sportive… et sédentaire.</h2>
+    </div>
+    <div>
+      <p>Un jour, j'ai compris que mes sorties running ne compensaient pas mes longues heures assise. Alors j'ai lancé <strong>Emimoove</strong>, un média pour sensibiliser à la sédentarité autrement : sans culpabiliser, sans jargon, avec des sources.</p>
+      <p>Bouge., c'est le prolongement : un blog aujourd'hui, et bientôt une appli pour t'aider à couper tes longues périodes assises. Des petits gestes, pas des exploits.</p>
+    </div>
+  </div>
+</section>
+
+<section class="conteneur piliers">
+  <div class="pilier"><span class="pilier__rond" style="--c:#FEE231"></span><h3>L'actu de la sédentarité</h3><p>Les études et recommandations sur la sédentarité, expliquées simplement, toujours avec la source.</p></div>
+  <div class="pilier"><span class="pilier__rond" style="--c:#84BA63"></span><h3>Être moins sédentaire</h3><p>Au bureau, en télétravail ou en cours : des astuces réalistes pour te lever plus souvent, sans tout chambouler.</p></div>
+  <div class="pilier"><span class="pilier__rond" style="--c:#28947F"></span><h3>Des petits défis</h3><p>Une pause par heure, jamais plus de 45 min assis·e… à tester seul·e ou entre collègues.</p></div>
+</section>
+
+<section class="conteneur bloc">
+  <div class="bloc__tete">
+    <h2>Derniers articles</h2>
+    <a href="/m-informer/" class="lien-fleche">Tous les articles →</a>
+  </div>
+  {% set liste = collections.articles | limit(3) %}
+  {% include "liste.njk" %}
+</section>
+
+<section class="conteneur bloc faq" aria-labelledby="faq-titre">
+  <h2 id="faq-titre">Vos questions sur la sédentarité</h2>
+  {% for f in faq %}
+  <details{% if loop.first %} open{% endif %}>
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.r }}</p>
+  </details>
+  {% endfor %}
+</section>
