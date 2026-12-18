@@ -1,0 +1,64 @@
+# Réglages de l'interface admin (ton-site/admin)
+backend:
+  name: github
+  repo: emivadrouille37-dev/bouge-blog
+  branch: main
+
+# Où sont rangées les images que tu ajoutes
+media_folder: src/img/uploads
+public_folder: /img/uploads
+
+site_url: https://bouge-blog.pages.dev
+display_url: https://bouge-blog.pages.dev
+
+collections:
+  - name: articles
+    label: Articles
+    label_singular: Article
+    folder: src/articles
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} — {{date | date('DD/MM/YYYY')}}"
+    sortable_fields: [date, title]
+    preview_path: "m-informer/{{slug}}"
+    fields:
+      - { label: "Titre", name: title, widget: string, hint: "Mets le mot-clé principal au début si possible (ex. : « Sédentarité au travail : … »)." }
+      - { label: "Titre pour Google (optionnel)", name: titre_seo, widget: string, required: false, hint: "60 caractères max. Si vide, le titre de l'article est utilisé." }
+      - { label: "Mots-clés", name: motscles, widget: string, required: false, hint: "Séparés par des virgules (ex. : sédentarité, sédentaire, télétravail)." }
+      - { label: "Date de publication", name: date, widget: datetime }
+      - { label: "Résumé (affiché sur la page d'accueil et dans Google)", name: description, widget: text, hint: "Entre 120 et 155 caractères, avec le mot-clé principal." }
+      - label: "Catégorie"
+        name: categorie
+        widget: select
+        options: [Actu, Astuces, Défis, Coulisses]
+        default: Actu
+      - { label: "Image de couverture", name: image, widget: image, required: false }
+      - { label: "Description de l'image (pour l'accessibilité)", name: image_alt, widget: string, required: false }
+      - { label: "Source (nom)", name: source, widget: string, required: false }
+      - { label: "Source (lien)", name: source_lien, widget: string, required: false }
+      - { label: "Brouillon (ne pas publier)", name: brouillon, widget: boolean, default: false }
+      - { label: "Texte de l'article", name: body, widget: markdown }
+
+  - name: pages
+    label: Pages
+    files:
+      - label: "Infos du site"
+        name: site
+        file: src/_data/site.json
+        fields:
+          - { label: "Nom du blog", name: titre, widget: string }
+          - { label: "Signature", name: signature, widget: string }
+          - { label: "Accroche du média", name: baseline, widget: string }
+          - { label: "Description (Google)", name: description, widget: text }
+          - { label: "Adresse du site", name: url, widget: string }
+          - { label: "Auteur", name: auteur, widget: string }
+          - { label: "E-mail de contact", name: email, widget: string }
+          - { label: "Région", name: region, widget: string }
+          - { label: "Clé Web3Forms (formulaire de contact)", name: web3forms_cle, widget: string, required: false, hint: "Reçue par e-mail après l'avoir demandée sur web3forms.com. Tant qu'elle est vide, la page Contact affiche ton e-mail à la place du formulaire." }
+          - label: "Réseaux sociaux"
+            name: reseaux
+            widget: object
+            fields:
+              - { label: YouTube, name: youtube, widget: string }
+              - { label: Instagram, name: instagram, widget: string }
+              - { label: TikTok, name: tiktok, widget: string }

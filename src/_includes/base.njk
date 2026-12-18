@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% set pageTitre = titre_seo or ((title + " | " + site.titre) if title else (site.titre + " | " + site.baseline)) %}
+  {% set pageDesc = description or site.description %}
+  <title>{{ pageTitre }}</title>
+  <meta name="description" content="{{ pageDesc }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:title" content="{{ pageTitre }}">
+  <meta property="og:description" content="{{ pageDesc }}">
+  <meta property="og:type" content="{{ 'article' if layout == 'post.njk' else 'website' }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  {% if image %}<meta property="og:image" content="{{ site.url }}{{ image }}">{% endif %}
+  <meta property="og:site_name" content="{{ site.titre }} — {{ site.baseline }}">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="theme-color" content="#28947F">
+  {% if page.url == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebSite", "@id": "{{ site.url }}/#site", "name": "{{ site.titre }}", "url": "{{ site.url }}/", "inLanguage": "fr-FR", "description": {{ site.description | dump | safe }}, "publisher": { "@id": "{{ site.url }}/#media" } },
+      { "@type": "Organization", "@id": "{{ site.url }}/#media", "name": "Emimoove — Bouge.", "url": "{{ site.url }}/", "description": "Média de sensibilisation à la sédentarité", "sameAs": ["{{ site.reseaux.youtube }}", "{{ site.reseaux.instagram }}", "{{ site.reseaux.tiktok }}"] },
+      { "@type": "FAQPage", "mainEntity": [{% for f in faq %}{ "@type": "Question", "name": {{ f.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.r | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}] }
+    ]
+  }
+  </script>
+  {% endif %}
+  {% if layout == "post.njk" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ title | dump | safe }},
+    "description": {{ description | dump | safe }},
+    "datePublished": "{{ page.date | dateIso }}",
+    "inLanguage": "fr-FR",
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+    {% if image %}"image": "{{ site.url }}{{ image }}",{% endif %}
+    "keywords": {{ (motscles or "sédentarité") | dump | safe }},
+    "author": { "@type": "Person", "name": "Emi (Emimoove)", "url": "{{ site.url }}/" },
+    "publisher": { "@type": "Organization", "name": "Emimoove — Bouge.", "url": "{{ site.url }}/" }
+  }
+  </script>
+  {% endif %}
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23FEE231'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur entete__in">
+      <a href="/" class="logo" aria-label="Bouge. — accueil">Bouge<span class="logo__point">.</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Accueil</a></li>
+          <li><a href="/m-informer/" {% if page.url.startsWith('/m-informer/') %}aria-current="page"{% endif %}>M'informer</a></li>
+          <li><a href="/contact/" {% if page.url == '/contact/' %}aria-current="page"{% endif %}>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    {{ content | safe }}
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__in">
+      <div>
+        <p class="logo logo--pied">Bouge<span class="logo__point">.</span></p>
+        <p class="pied__sig">{{ site.signature }}</p>
+        <p class="pied__base">{{ site.baseline }}</p>
+      </div>
+      <ul class="reseaux">
+        <li><a href="/">Accueil</a></li>
+        <li><a href="/m-informer/">M'informer</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="{{ site.reseaux.instagram }}" rel="me">Instagram</a></li>
+        <li><a href="{{ site.reseaux.youtube }}" rel="me">YouTube</a></li>
+        <li><a href="{{ site.reseaux.tiktok }}" rel="me">TikTok</a></li>
+      </ul>
+    </div>
+    <div class="conteneur">
+      <p class="pied__mention">Bouge. est un média de sensibilisation à la sédentarité, pas un avis médical. En cas de doute sur ta santé, parles-en à un·e professionnel·le.</p>
+    </div>
+  </footer>
+</body>
+</html>

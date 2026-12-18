@@ -1,0 +1,33 @@
+---
+layout: base.njk
+---
+<article class="article">
+  <header class="article__tete conteneur conteneur--etroit">
+    <a href="/m-informer/" class="retour">← Tous les articles</a>
+    {% if categorie %}<p class="pastille pastille--{{ categorie | slugify }}">{{ categorie }}</p>{% endif %}
+    <h1>{{ title }}</h1>
+    {% if description %}<p class="chapo">{{ description }}</p>{% endif %}
+    <p class="meta"><time datetime="{{ page.date | dateIso }}">{{ page.date | dateFr }}</time> · {{ content | lecture }} min de lecture</p>
+  </header>
+
+  {% if image %}
+  <figure class="article__image conteneur conteneur--large">
+    <img src="{{ image }}" alt="{{ image_alt or '' }}">
+  </figure>
+  {% endif %}
+
+  <div class="prose conteneur conteneur--etroit">
+    {{ content | safe }}
+  </div>
+
+  {% if source %}
+  <aside class="source conteneur conteneur--etroit">
+    <strong>Source :</strong> {% if source_lien %}<a href="{{ source_lien }}">{{ source }}</a>{% else %}{{ source }}{% endif %}
+  </aside>
+  {% endif %}
+
+  <section class="encart conteneur conteneur--etroit">
+    <p class="encart__titre">Ta micro-pause du moment 💚</p>
+    <p>Si tu lis ça assis·e depuis un moment : lève-toi, va remplir ton verre d'eau, et reviens. C'est tout. Des petits gestes, pas des exploits.</p>
+  </section>
+</article>

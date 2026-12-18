@@ -1,0 +1,21 @@
+{% if liste.length %}
+<ul class="cartes">
+  {% for a in liste %}
+  <li class="carte" data-cat="{{ a.data.categorie }}">
+    <a href="{{ a.url }}" class="carte__lien">
+      <div class="carte__visuel carte__visuel--{{ loop.index0 % 4 }}">
+        {% if a.data.image %}<img src="{{ a.data.image }}" alt="" loading="lazy">{% else %}<span aria-hidden="true">Bouge<span class="logo__point">.</span></span>{% endif %}
+      </div>
+      <div class="carte__corps">
+        {% if a.data.categorie %}<p class="pastille pastille--{{ a.data.categorie | slugify }}">{{ a.data.categorie }}</p>{% endif %}
+        <h3>{{ a.data.title }}</h3>
+        {% if a.data.description %}<p>{{ a.data.description }}</p>{% endif %}
+        <p class="meta"><time datetime="{{ a.date | dateIso }}">{{ a.date | dateFr }}</time></p>
+      </div>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="vide">Le premier article arrive très vite 🌱</p>
+{% endif %}
