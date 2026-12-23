@@ -1,0 +1,18 @@
+---
+layout: post.njk
+permalink: /admin/apercu/index.html
+eleventyExcludeFromCollections: true
+noindex: true
+title: "Aperçu"
+description: "Aperçu d'un article"
+categorie: Actu
+image: "/img/emi.webp"
+image_alt: ""
+source: "Source"
+source_lien: "/"
+---
+{# Page vide au gabarit d'un article : c'est /admin/apercu.js qui la remplit, dans le navigateur d'Emi uniquement. #}
+<p>Chargement de l'aperçu…</p>
+<script src="/admin/lib/markdown-it.min.js" defer></script>
+<script src="/admin/lib/js-yaml.min.js" defer></script>
+<script src="/admin/apercu.js" defer></script>

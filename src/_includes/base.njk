@@ -6,7 +6,8 @@
   {% set pageTitre = titre_seo or ((title + " | " + site.titre) if title else (site.titre + " | " + site.baseline)) %}
   {% set pageDesc = description or site.description %}
   <title>{{ pageTitre }}</title>
-  <meta name="description" content="{{ pageDesc }}">
+  <meta name="description" content="{{ pageDesc }}">{% if noindex %}
+  <meta name="robots" content="noindex">{% endif %}
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:title" content="{{ pageTitre }}">
   <meta property="og:description" content="{{ pageDesc }}">

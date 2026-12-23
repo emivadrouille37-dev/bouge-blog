@@ -4,6 +4,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/img");
   eleventyConfig.addPassthroughCopy("src/admin");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
+  // Bibliothèques de l'aperçu des brouillons (les mêmes que celles d'Eleventy)
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/markdown-it/dist/markdown-it.min.js": "admin/lib/markdown-it.min.js",
+    "node_modules/js-yaml/dist/js-yaml.min.js": "admin/lib/js-yaml.min.js",
+  });
 
   // Articles publiés (hors brouillons), du plus récent au plus ancien
   eleventyConfig.addCollection("articles", (api) =>
