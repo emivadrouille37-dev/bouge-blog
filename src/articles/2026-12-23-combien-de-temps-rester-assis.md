@@ -5,8 +5,8 @@ motscles: "combien de temps rester assis, temps assis, position assise, pause s�
 date: 2026-12-23
 description: "Combien de temps peut-on rester assis ? L'Anses conseille de marcher 3 à 5 minutes toutes les 30 minutes. Voici comment t'y mettre, sans pression."
 categorie: Astuces
-image: ""
-image_alt: ""
+image: "/img/uploads/combien-de-temps-rester-assis.jpg"
+image_alt: "Dessin d'une jeune femme rousse assise à son bureau, puis qui marche une gourde à la main après 30 minutes."
 source: "Anses, avis sur les ruptures de sédentarité (2025)"
 source_lien: "https://www.anses.fr/system/files/NUT2025-SA-0031.pdf"
 brouillon: true
