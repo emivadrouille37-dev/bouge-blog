@@ -59,7 +59,7 @@
       <nav aria-label="Navigation principale">
         <ul class="nav">
           <li><a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Accueil</a></li>
-          <li><a href="/m-informer/" {% if page.url.startsWith('/m-informer/') %}aria-current="page"{% endif %}>M'informer</a></li>
+          <li><a href="/m-informer/" {% if page.url and page.url.startsWith('/m-informer/') %}aria-current="page"{% endif %}>M'informer</a></li>
           <li><a href="/contact/" {% if page.url == '/contact/' %}aria-current="page"{% endif %}>Contact</a></li>
         </ul>
       </nav>
