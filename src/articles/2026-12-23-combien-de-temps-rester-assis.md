@@ -9,7 +9,7 @@ image: /img/uploads/combien-de-temps-rester-assis.jpg
 image_alt: Dessin d'une jeune femme rousse assise à son bureau, puis qui marche une gourde à la main après 30 minutes.
 source: Anses, avis sur les ruptures de sédentarité (2025)
 source_lien: https://www.anses.fr/system/files/NUT2025-SA-0031.pdf
-brouillon: true
+brouillon: false
 ---
 
 Tu t'assois pour répondre à un mail. Tu relèves la tête, il est midi. Moi qui passe 7 à 8 heures par jour assise, je connais bien ce tour de magie x)
