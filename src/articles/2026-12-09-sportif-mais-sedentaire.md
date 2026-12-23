@@ -33,7 +33,7 @@ Selon l'Anses, **95 % des adultes en France** sont exposés à un risque pour le
 
 Pas besoin d'un programme de sportif de haut niveau. L'idée, c'est surtout de **couper les longues périodes assises**, régulièrement :
 
-1. **Te lever toutes les 30 à 45 minutes**, même 2 minutes.
+1. **Te lever idéalement toutes les 30 minutes** pour marcher 3 à 5 minutes. Même une minute, c'est déjà un début.
 2. **Passer tes appels debout** (ou en marchant, c'est encore mieux).
 3. **Aller remplir ta gourde plus souvent**, en prenant le chemin le plus long.
 4. **Prendre les escaliers** quand tu peux.

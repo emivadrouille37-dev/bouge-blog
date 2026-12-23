@@ -41,7 +41,8 @@ Pense ensuite à mettre la nouvelle adresse dans `site.json`, `config.yml` et `r
 `ton-site/admin` → **Articles** → **New** → tu écris → **Save / Publish**.
 Le site se met à jour tout seul en 1 à 2 minutes.
 Coche « Brouillon » pour enregistrer sans publier.
-Bouton jaune **« Aperçu »** (en bas à droite de l'éditeur) : montre l'article tel qu'il sera sur le site,
+Bouton vert **« Publier »** (en haut à droite) : met l'article en ligne après confirmation.
+Bouton jaune **« Aperçu »** (juste à côté) : montre l'article tel qu'il sera sur le site,
 sans le publier. L'onglet se met à jour pendant que tu écris.
 
 ## Activer le formulaire de contact (une seule fois, 2 minutes)

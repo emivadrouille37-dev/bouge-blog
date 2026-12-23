@@ -36,7 +36,7 @@ collections:
       - { label: "Description de l'image (pour l'accessibilité)", name: image_alt, widget: string, required: false }
       - { label: "Source (nom)", name: source, widget: string, required: false }
       - { label: "Source (lien)", name: source_lien, widget: string, required: false }
-      - { label: "Brouillon (ne pas publier)", name: brouillon, widget: boolean, default: false }
+      - { label: "Brouillon (ne pas publier)", name: brouillon, widget: boolean, default: true, hint: "Se décoche tout seul quand tu cliques sur « Publier »." }
       - { label: "Texte de l'article", name: body, widget: markdown }
 
   - name: pages
