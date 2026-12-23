@@ -1,6 +1,6 @@
 ---
-title: Combien de temps peut-on rester assis ? La règle des 30 minutes
-titre_seo: Combien de temps rester assis ? La règle des 30 minutes
+title: Combien de temps peut-on rester assis maximum ? La règle des 30min
+titre_seo: 'Sédentarité : Combien de temps rester assis maximum ? La règle des 30min'
 motscles: combien de temps rester assis, temps assis, position assise, pause sédentarité, se lever toutes les 30 minutes, sédentarité au travail
 date: 2026-12-23
 description: Combien de temps peut-on rester assis ? L'Anses conseille de marcher 3 à 5 minutes toutes les 30 minutes. Voici comment t'y mettre, sans pression.
