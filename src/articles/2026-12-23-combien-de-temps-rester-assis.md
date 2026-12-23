@@ -53,7 +53,7 @@ Commence par **une seule pause par demi-journée**, puis ajoutes-en quand ça de
 - **Remplis un petit verre** plutôt qu'une grande gourde. Tu te lèveras plus souvent.
 - **Accroche la pause à un repère** : un mail envoyé, une visio finie, un épisode terminé.
 
-[VÉCU D'EMI : as-tu déjà essayé de te lever toutes les 30 minutes ? Combien de temps as-tu tenu, et qu'est-ce qui t'a fait craquer ou tenir ?]
+Personnellement, j'ai déjà essayé de me lever toutes les 30 minutes pour couper mes trop longues périodes assises. Mais c'est encore difficile à mettre en place, surtout quand je suis au bureau et pas en télétravail. Et encore, c'est sans compter les réunions ! Il me faudrait un rappel sur mon téléphone ou sur ma montre, je pense… À méditer !
 
 **L'erreur fréquente :** viser une pause toutes les 30 minutes dès le premier jour, en rater trois et tout abandonner. Une pause de plus qu'hier, c'est déjà une pause de plus.
 
