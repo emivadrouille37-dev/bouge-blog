@@ -1,14 +1,14 @@
 ---
-title: "Comment bouger davantage en télétravail ?"
-titre_seo: "Comment bouger davantage en télétravail ? 6 gestes simples"
-motscles: "comment bouger davantage en télétravail, sédentarité télétravail, bouger en télétravail, temps assis télétravail, pause active télétravail"
-date: 2026-12-23
-description: "Comment bouger davantage en télétravail ? Remplace le trajet disparu, marche pendant tes appels… 6 gestes simples pour rester moins longtemps assis."
+title: Comment bouger davantage en télétravail ?
+titre_seo: Comment bouger davantage en télétravail ? 6 gestes simples
+motscles: comment bouger davantage en télétravail, sédentarité télétravail, bouger en télétravail, temps assis télétravail, pause active télétravail
+date: 2026-12-25T01:00:00
+description: Comment bouger davantage en télétravail ? Remplace le trajet disparu, marche pendant tes appels… 6 gestes simples pour rester moins longtemps assis.
 categorie: Astuces
-image: "/img/uploads/bouger-davantage-teletravail.jpg"
-image_alt: "Dessin d'une jeune femme rousse qui travaille chez elle devant son ordinateur, puis qui passe la porte et marche dehors, téléphone à la main."
-source: "Santé publique France, Baromètre 2024, synthèse sur la sédentarité"
-source_lien: "https://www.santepubliquefrance.fr/sites/default/files/rdd/document/907046_spf00006350.pdf"
+image: /img/uploads/bouger-davantage-teletravail.jpg
+image_alt: Dessin d'une jeune femme rousse qui travaille chez elle devant son ordinateur, puis qui passe la porte et marche dehors, téléphone à la main.
+source: Santé publique France, Baromètre 2024, synthèse sur la sédentarité
+source_lien: https://www.santepubliquefrance.fr/sites/default/files/rdd/document/907046_spf00006350.pdf
 brouillon: true
 ---
 
