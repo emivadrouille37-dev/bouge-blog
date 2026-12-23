@@ -18,25 +18,29 @@ Alors, **combien de temps peut-on rester assis** sans bouger ? L'idéal, selon 
 
 ## Combien de temps peut-on rester assis sans se lever ?
 
-**L'Anses recommande de marcher 3 à 5 minutes, idéalement toutes les 30 minutes.** L'agence sanitaire française a publié [ce repère en octobre 2025](https://www.anses.fr/fr/actualite/marcher-regulierement-5-minutes-preserver-sa-sante). Les effets s'atténuent quand on espace les pauses, surtout au-delà d'une heure.
+**Depuis octobre 2025, l'Anses recommande aux adultes de marcher 3 à 5 minutes, idéalement toutes les 30 minutes.** C'est [le repère de l'agence sanitaire française](https://www.anses.fr/fr/actualite/marcher-regulierement-5-minutes-preserver-sa-sante), dans un pays où l'on passe en moyenne sept heures par jour assis. Les effets s'atténuent quand on espace les pauses, surtout au-delà d'une heure.
 
 En clair : la demi-heure est la cible, l'heure est le moment où il devient vraiment utile de te lever. Aucune sonnerie de danger ne se déclenche à la 31e minute.
+
+Petit rappel au passage : **la sédentarité, c'est le temps passé assis ou allongé, éveillé, en dépensant très peu d'énergie** ([définition de l'INRS](https://www.inrs.fr/risques/postures-sedentaires/definition.html)). On peut donc être sportif et sédentaire à la fois.
 
 Tu as peut-être lu « toutes les 90 à 120 minutes » ailleurs. C'était le conseil de 2016, mis à jour depuis.
 
 ## Pourquoi toutes les 30 minutes ?
 
-**C'est le rythme pour lequel les preuves sont les plus solides, surtout pour le sucre dans le sang.** Pour [son avis de 2025](https://www.anses.fr/system/files/NUT2025-SA-0031.pdf), l'Anses a retenu 76 articles scientifiques. Marcher 5 minutes toutes les 30 minutes aide le corps à mieux gérer le sucre après un repas. L'effet est modéré, mais il revient d'une étude à l'autre.
+**C'est le rythme pour lequel les preuves sont les plus solides, surtout pour le sucre dans le sang.** Selon [l'avis de l'Anses de 2025](https://www.anses.fr/system/files/NUT2025-SA-0031.pdf), fondé sur 76 articles scientifiques, marcher 5 minutes toutes les 30 minutes aide le corps à mieux gérer le sucre après un repas. L'effet est modéré, mais il revient d'une étude à l'autre.
 
 Le meilleur moment pour y penser, c'est donc après manger. Pile quand la chaise nous appelle.
 
 Ces pauses pourraient aussi aider côté fatigue et humeur. Là, les preuves sont plus fragiles.
 
-**Ce que ces études ne disent pas :** elles mesurent surtout des effets immédiats, pas ce qui se passe après des années. Et ces pauses n'effacent pas tout le risque lié à de longues journées assises. Elles s'ajoutent à l'activité physique, elles ne la remplacent pas. Je t'en parle dans [sportive mais sédentaire : pourquoi le sport ne compense pas le temps assis](/m-informer/sportif-mais-sedentaire/).
+**Ce que ces études ne disent pas :** elles mesurent surtout des effets immédiats, pas ce qui se passe après des années. Et ces pauses n'effacent pas tout le risque lié à de longues journées assises. Elles s'ajoutent à l'activité physique, elles ne la remplacent pas.
+
+L'inverse est vrai aussi. Je fais 30 minutes à 1 heure de sport par jour, grand maximum. En face, il y a mes heures de bureau et la petite série du soir… le calcul est vite fait. Je t'en parle dans [sportive mais sédentaire : pourquoi le sport ne compense pas le temps assis](/m-informer/sportif-mais-sedentaire/).
 
 ## Se mettre debout, est-ce que ça suffit ?
 
-**Se lever, c'est bien. Marcher, c'est mieux documenté.** Rester simplement debout n'a pas montré d'effet clair sur le sucre dans le sang, sauf dans un protocole très costaud : 15 minutes debout toutes les 30 minutes.
+**Pas vraiment : selon l'avis de l'Anses de 2025, rester debout sans marcher n'améliore pas la gestion du sucre dans le sang.** Une seule exception, un protocole très costaud : 15 minutes debout toutes les 30 minutes. Alors, tant qu'à te lever, fais quelques pas.
 
 Pas besoin de transpirer pour autant. Une marche tranquille, entre 3 et 6 km/h, convient. Le temps d'une chanson, en gros.
 
@@ -65,6 +69,6 @@ Lève-toi dès qu'elle se termine, et marche quelques minutes avant la suivante.
 
 ## À toi de jouer
 
-Sur Bouge., le média qui sensibilise à la sédentarité, on préfère les petits gestes aux exploits. Alors ton défi du jour tient en une ligne : **5 minutes de marche après ton prochain repas.** Tu me raconteras ? 💚
+Sur [Bouge., le média qui sensibilise à la sédentarité](/), on préfère les petits gestes aux exploits. Alors ton défi du jour tient en une ligne : **5 minutes de marche après ton prochain repas.** Tu me raconteras ? 💚
 
 **Bouge aujourd'hui pour demain.**
