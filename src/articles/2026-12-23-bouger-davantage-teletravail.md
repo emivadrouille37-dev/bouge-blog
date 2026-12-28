@@ -12,8 +12,6 @@ source_lien: https://www.santepubliquefrance.fr/sites/default/files/rdd/document
 brouillon: false
 ---
 
-8 h 58, tu te lèves. 9 h, tu es au travail. Entre les deux : douze pas, dont trois pour le café x)
-
 Alors, **comment bouger davantage en télétravail ?** Commence par remplacer ce qui a disparu : le trajet. Marche quelques minutes avant et après ta journée, puis lève-toi souvent entre les deux. Pas besoin de tenue de sport ni de matériel, juste de quelques repères.
 
 ## Pourquoi bouge-t-on moins en télétravail ?
