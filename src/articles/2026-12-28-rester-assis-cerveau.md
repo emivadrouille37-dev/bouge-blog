@@ -16,7 +16,7 @@ Quand un montage vidéo m'absorbe, je reste clouée à ma chaise. Mon cerveau tr
 
 Alors, **rester assis est-il mauvais pour le cerveau ?** Passer de très longues journées assis est associé à un risque plus élevé de démence après 60 ans, surtout au-delà de 10 heures par jour. Mais aucune étude ne prouve, à elle seule, que la chaise en est la cause. On regarde ça ensemble. 
 
-## Rester assis longtemps, quel effet sur le cerveau ?
+## Rester assis longtemps : Quel effet sur le cerveau ?
 
 **Après 60 ans, le risque de démence augmente nettement au-delà de 10 heures assis ou allongé par jour, selon** [**une étude publiée en 2023 dans la revue JAMA**](https://pmc.ncbi.nlm.nih.gov/articles/PMC10498332)**.** Les chercheurs ont suivi près de 50 000 Britanniques pendant presque 7 ans, avec un capteur au poignet au départ.
 
