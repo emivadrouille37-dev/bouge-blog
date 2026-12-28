@@ -5,8 +5,8 @@ motscles: comment bouger davantage en télétravail, sédentarité télétravail
 date: 2026-12-25T01:00:00
 description: Comment bouger davantage en télétravail ? Remplace le trajet disparu, marche pendant tes appels… 6 gestes simples pour rester moins longtemps assis.
 categorie: Astuces
-image: /img/uploads/bouger-davantage-teletravail.jpg
-image_alt: Dessin d'une jeune femme rousse qui travaille chez elle devant son ordinateur, puis qui passe la porte et marche dehors, téléphone à la main.
+image: /img/uploads/bouger-davantage-teletravail-v2.jpg
+image_alt: Dessin d'une jeune femme rousse à queue de cheval qui marche dans son salon pendant une visio, casque sur les oreilles et téléphone à la main, pendant que son chat occupe sa chaise de bureau.
 source: Santé publique France, Baromètre 2024, synthèse sur la sédentarité
 source_lien: https://www.santepubliquefrance.fr/sites/default/files/rdd/document/907046_spf00006350.pdf
 brouillon: true
