@@ -43,6 +43,8 @@ Petit rappel : **la sédentarité, c'est le temps passé assis ou allongé, év
 
 Le bon rythme, c'est de te lever toutes les 30 minutes si tu peux. Je t'explique d'où vient ce repère dans [combien de temps peut-on rester assis](/m-informer/combien-de-temps-rester-assis/).
 
+De mon côté, j'ai plus de mal à me lever toutes les 30 minutes au bureau que chez moi. À la maison, c'est le linge, la vaisselle ou une boisson à aller chercher qui me font bouger. Par contre, quand les visios s'enchaînent ou qu'un montage vidéo m'absorbe, je reste clouée à ma chaise, télétravail ou pas !
+
 **L'erreur fréquente :** compter sur la séance de sport du soir pour tout rattraper. Elle te fait du bien, garde-la ! Mais elle ne coupe pas les longues heures assises de la journée.
 
 ## Tes questions sur le télétravail
