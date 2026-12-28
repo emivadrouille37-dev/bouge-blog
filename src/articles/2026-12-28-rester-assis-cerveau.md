@@ -14,7 +14,9 @@ brouillon: true
 
 Quand un montage vidéo m'absorbe, je reste clouée à ma chaise. Mon cerveau travaille, lui, donc tout va bien… non ?
 
-Alors, **rester assis est-il mauvais pour le cerveau ?** Passer de très longues journées assis est associé à un risque plus élevé de démence après 60 ans, surtout au-delà de 10 heures par jour. Mais aucune étude ne prouve, à elle seule, que la chaise en est la cause. On regarde ça ensemble, sans paniquer.
+Alors, **rester assis est-il mauvais pour le cerveau ?** Passer de très longues journées assis est associé à un risque plus élevé de démence après 60 ans, surtout au-delà de 10 heures par jour. Mais c'est un lien, pas la preuve que la chaise en est la cause.
+
+Et bonne nouvelle : un essai mené sur 2 111 seniors montre qu'on peut encore agir, même après 60 ans. On regarde ça ensemble, sans paniquer.
 
 ## Rester assis longtemps, quel effet sur le cerveau ?
 
@@ -45,7 +47,7 @@ Donc non, ton livre du soir n'est pas ton ennemi. Mais ton dos, ton cœur et tes
 
 ## Changer ses habitudes, est-ce que ça marche ?
 
-**Oui, un peu, d'après [l'essai américain U.S. POINTER, publié en 2025 dans le JAMA](https://jamanetwork.com/journals/jama/fullarticle/2837046).** C'est l'étude « sur 2 100 seniors » dont on a beaucoup parlé. Pendant 2 ans, 2 111 personnes de 60 à 79 ans, peu actives et à risque de déclin, ont changé leur mode de vie.
+**Oui, un peu, d'après [l'essai américain U.S. POINTER, publié en 2025 dans le JAMA](https://jamanetwork.com/journals/jama/fullarticle/2837046).** Pendant 2 ans, 2 111 personnes de 60 à 79 ans, peu actives et à risque de déclin, ont changé leur mode de vie.
 
 - Un groupe était très encadré : cardio 4 fois par semaine, renforcement, alimentation, jeux pour le cerveau, suivi de santé.
 - L'autre avançait à son rythme, avec des conseils et peu de réunions.
