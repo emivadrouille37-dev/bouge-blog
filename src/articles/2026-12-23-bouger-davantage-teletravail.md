@@ -9,7 +9,7 @@ image: /img/uploads/bouger-davantage-teletravail-v2.jpg
 image_alt: Dessin d'une jeune femme rousse à queue de cheval qui marche dans son salon pendant une visio, casque sur les oreilles et téléphone à la main, pendant que son chat occupe sa chaise de bureau.
 source: Santé publique France, Baromètre 2024, synthèse sur la sédentarité
 source_lien: https://www.santepubliquefrance.fr/sites/default/files/rdd/document/907046_spf00006350.pdf
-brouillon: true
+brouillon: false
 ---
 
 8 h 58, tu te lèves. 9 h, tu es au travail. Entre les deux : douze pas, dont trois pour le café x)
