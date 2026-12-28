@@ -30,7 +30,7 @@ Attention, le télétravail n'explique pas tout. Les métiers qui se font à dis
 
 Petit rappel : **la sédentarité, c'est le temps passé assis ou allongé, éveillé, en dépensant très peu d'énergie**. On peut donc être sportif et sédentaire à la fois. C'est mon cas, et j'en parle dans [sportive mais sédentaire](/m-informer/sportif-mais-sedentaire/).
 
-## Comment bouger davantage en télétravail ? 6 gestes simples
+## 6 astuces pour bouger davantage en télétravail
 
 **Choisis un seul geste pour commencer, et garde-le une semaine.** Du plus facile au plus engageant :
 
@@ -42,8 +42,6 @@ Petit rappel : **la sédentarité, c'est le temps passé assis ou allongé, év
 6. **Garde un faux trajet.** Dix minutes de marche avant d'allumer l'ordinateur, dix après l'avoir éteint. Ça coupe aussi la journée en deux.
 
 Le bon rythme, c'est de te lever toutes les 30 minutes si tu peux. Je t'explique d'où vient ce repère dans [combien de temps peut-on rester assis](/m-informer/combien-de-temps-rester-assis/).
-
-De mon côté, j'ai plus de mal à me lever toutes les 30 minutes au bureau que chez moi. [VÉCU D'EMI : qu'est-ce qui te fait te lever quand tu travailles chez toi, et qu'est-ce qui te cloue quand même à ta chaise certains jours ?]
 
 **L'erreur fréquente :** compter sur la séance de sport du soir pour tout rattraper. Elle te fait du bien, garde-la ! Mais elle ne coupe pas les longues heures assises de la journée.
 
