@@ -51,7 +51,7 @@ De mon côté, j'ai plus de mal à me lever toutes les 30 minutes au bureau que 
 
 ### Faut-il acheter un bureau debout ou un tapis de marche ?
 
-Non, tu peux commencer sans rien acheter. L'[INRS](https://inrs.fr/dam/jcr:17b20573-3632-4bac-9446-8c52f4c5f97e/ed6454.pdf), l'organisme de référence sur la santé au travail, suggère par exemple de surélever l'écran avec un meuble de la maison pour suivre une visio debout. Et rester debout ne remplace pas quelques pas.
+Tu peux commencer sans rien acheter. L'[INRS](https://inrs.fr/dam/jcr:17b20573-3632-4bac-9446-8c52f4c5f97e/ed6454.pdf), l'organisme de référence sur la santé au travail, suggère par exemple de surélever l'écran avec un meuble de la maison pour suivre une visio debout. Et rester debout ne remplace pas quelques pas. Mais je me suis laissée tenter par le tapis de marche et j'avoue que ça a changé mes journées ! Je te l'explique bientôt. 
 
 ### Et si je n'ai pas le temps de faire des pauses ?
 
