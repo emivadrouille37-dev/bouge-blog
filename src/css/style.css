@@ -118,6 +118,13 @@ h1, h2, h3 { font-family: var(--titre); font-weight: 900; line-height: 1.12; col
 .prose li::marker { color: var(--canard); font-weight: 800; }
 .prose blockquote { margin: 1.8rem 0; padding: 1rem 1.4rem; border-left: 5px solid var(--jaune); background: var(--blanc); border-radius: 0 14px 14px 0; font-style: italic; }
 .prose img { border-radius: 16px; margin: 1.6rem 0; }
+.prose table { width: 100%; margin: 1.8rem 0; border-collapse: separate; border-spacing: 0; background: var(--blanc); border: 2px solid var(--fonce); border-radius: 16px; overflow: hidden; font-size: 1.15rem; line-height: 1.4; }
+.prose th, .prose td { padding: .8rem 1.1rem; text-align: left; vertical-align: top; }
+.prose th { background: var(--fonce); color: var(--creme); font-weight: 800; }
+.prose td { border-top: 1px solid var(--ligne); }
+.prose tbody tr:first-child td { border-top: 0; }
+.prose th + th, .prose td + td { border-left: 1px solid var(--ligne); }
+@media (max-width: 520px) { .prose table { font-size: 1.05rem; } .prose th, .prose td { padding: .65rem .75rem; } }
 
 .source { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--ligne); font-size: 1rem; color: #4b625e; }
 .encart { margin-top: 2.5rem; background: var(--blanc); border: 2px solid var(--jaune); border-radius: var(--rayon); padding: 1.4rem 1.6rem; }
