@@ -1,15 +1,15 @@
 ---
-title: "Sportive mais sédentaire : pourquoi le sport ne compense pas le temps assis"
-titre_seo: "Sportif mais sédentaire : le sport ne compense pas le temps assis"
-motscles: "sédentarité, sédentaire, sportif sédentaire, temps assis, inactivité physique"
+title: 'Sportive mais sédentaire : pourquoi le sport ne compense pas le temps assis'
+titre_seo: 'Sportif mais sédentaire : le sport ne compense pas le temps assis'
+motscles: sédentarité, sédentaire, sportif sédentaire, temps assis, inactivité physique
 date: 2026-12-09
 description: "On peut courir des marathons et être sédentaire. Sédentarité, inactivité, chiffres de l'Anses : pourquoi le sport ne compense pas 8 h assis par jour."
 categorie: Actu
-image: ""
-image_alt: ""
-source: "Anses, avis sur l'activité physique et la sédentarité (février 2022)"
-source_lien: "https://www.anses.fr/fr/content/manque-dactivite-physique-et-exces-de-sedentarite-une-priorite-de-sante-publique"
-brouillon: false
+image: ''
+image_alt: ''
+source: Anses, avis sur l'activité physique et la sédentarité (février 2022)
+source_lien: https://www.anses.fr/fr/content/manque-dactivite-physique-et-exces-de-sedentarite-une-priorite-de-sante-publique
+brouillon: true
 ---
 
 Je cours des marathons. Je grimpe des montagnes. Et pourtant, je suis **sédentaire** : en semaine, je passe **environ 8 heures par jour assise** devant un écran. Pendant longtemps, je me suis dit que l'un compensait l'autre. Spoiler : pas vraiment.
