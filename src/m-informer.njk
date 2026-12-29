@@ -11,7 +11,7 @@ eleventyExcludeFromCollections: true
 
   <div class="outils" role="group" aria-label="Filtrer les articles">
     <div class="filtres" id="filtres">
-      {% for c in ["Tout", "Actu", "Astuces", "Défis", "Coulisses"] %}
+      {% for c in ["Tout", "Actu", "Astuces"] %}
       <button type="button" class="filtre" data-c="{{ c }}" aria-pressed="{{ 'true' if c == 'Tout' else 'false' }}">{{ c }}</button>
       {% endfor %}
     </div>

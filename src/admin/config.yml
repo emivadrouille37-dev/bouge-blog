@@ -30,7 +30,7 @@ collections:
       - label: "Catégorie"
         name: categorie
         widget: select
-        options: [Actu, Astuces, Défis, Coulisses]
+        options: [Actu, Astuces]
         default: Actu
       - { label: "Image de couverture", name: image, widget: image, required: false }
       - { label: "Description de l'image (pour l'accessibilité)", name: image_alt, widget: string, required: false }
