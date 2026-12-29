@@ -5,11 +5,11 @@ motscles: rester assis cerveau, sédentarité cerveau, temps assis mémoire, pos
 date: 2026-12-28
 description: Rester assis longtemps est-il mauvais pour le cerveau ? Ce que montrent vraiment les études sur la mémoire, et 4 gestes simples pour bouger plus.
 categorie: Actu
-image: /img/uploads/rester-assis-cerveau.jpg
+image: /img/uploads/rester-assis-cerveau-v2.jpg
 image_alt: Dessin d'une jeune femme rousse assise à son ordinateur, pendant qu'un petit cerveau souriant en baskets part marcher.
 source: JAMA, Sedentary Behavior and Incident Dementia Among Older Adults (2023)
 source_lien: https://pmc.ncbi.nlm.nih.gov/articles/PMC10498332
-brouillon: true
+brouillon: false
 ---
 
 Quand un montage vidéo m'absorbe, je reste clouée à ma chaise. Mon cerveau travaille, lui, donc tout va bien… non ?
